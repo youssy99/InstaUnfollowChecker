@@ -1,14 +1,15 @@
 {
-  "homepage": "http://youssy99.github.io/InstaUnfollowChecker",
-  "name": "instafollowers",
+  "homepage": "https://youssy99.github.io/InstaUnfollowChecker",
+  "name": "instaunfollowchecker",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
+    "test": "node --test",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
